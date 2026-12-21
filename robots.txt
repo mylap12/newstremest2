@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://streameast.company/sitemap.xml
+Sitemap: https://streameastv2.rocks/sitemap.xml
